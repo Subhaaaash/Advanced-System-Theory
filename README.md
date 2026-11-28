@@ -21,6 +21,7 @@ Advanced-System-Theory/
 ├── Exercise-04_Discrete-Time-Systems-and-Discretization/ ← same structure (Week 04)
 ├── Exercise-05_Laplace-Transform/              ← same structure (Week 05)
 ├── Exercise-06_z-Transform/                    ← same structure (Week 06)
+├── Exercise-07_Frequency-Response/             ← same structure (Week 07)
 └── tools/
     ├── build_pdfs.sh                           ← regenerate the PDFs from the Markdown
     └── pdf-header.tex                          ← LaTeX header: bold vectors/matrices as in the lecture
@@ -35,6 +36,7 @@ Advanced-System-Theory/
 | 4 | Week 04 | Discrete-time systems and discretization | [md](Exercise-04_Discrete-Time-Systems-and-Discretization/concepts.md) · [pdf](Exercise-04_Discrete-Time-Systems-and-Discretization/pdf/concepts.pdf) | [md](Exercise-04_Discrete-Time-Systems-and-Discretization/solutions.md) · [pdf](Exercise-04_Discrete-Time-Systems-and-Discretization/pdf/solutions.pdf) | [python](Exercise-04_Discrete-Time-Systems-and-Discretization/python) | Tasks 1–5 ✅ |
 | 5 | Week 05 | Laplace transform | [md](Exercise-05_Laplace-Transform/concepts.md) · [pdf](Exercise-05_Laplace-Transform/pdf/concepts.pdf) | [md](Exercise-05_Laplace-Transform/solutions.md) · [pdf](Exercise-05_Laplace-Transform/pdf/solutions.pdf) | [python](Exercise-05_Laplace-Transform/python) | Tasks 1–4 ✅ |
 | 6 | Week 06 | z-transform | [md](Exercise-06_z-Transform/concepts.md) · [pdf](Exercise-06_z-Transform/pdf/concepts.pdf) | [md](Exercise-06_z-Transform/solutions.md) · [pdf](Exercise-06_z-Transform/pdf/solutions.pdf) | [python](Exercise-06_z-Transform/python) | Tasks 1–3 ✅ |
+| 7 | Week 07 | Frequency response | [md](Exercise-07_Frequency-Response/concepts.md) · [pdf](Exercise-07_Frequency-Response/pdf/concepts.pdf) | [md](Exercise-07_Frequency-Response/solutions.md) · [pdf](Exercise-07_Frequency-Response/pdf/solutions.pdf) | [python](Exercise-07_Frequency-Response/python) | Tasks 1–4 ✅ |
 
 ## How to use
 
@@ -51,6 +53,7 @@ Advanced-System-Theory/
    python Exercise-04_Discrete-Time-Systems-and-Discretization/python/task5_discretization.py
    python Exercise-05_Laplace-Transform/python/task4_poles_zeros.py
    python Exercise-06_z-Transform/python/task1_block_diagrams.py
+   python Exercise-07_Frequency-Response/python/task4_series_connection.py
    ```
 
 The Markdown files use LaTeX math, which GitHub renders directly. The PDFs can be rebuilt with `bash tools/build_pdfs.sh` (needs `pandoc` and `xelatex`).
